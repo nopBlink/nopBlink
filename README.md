@@ -35,9 +35,7 @@ researcher@github:~$ tree
 └── experiments/
 ```
 ```console
-researcher@github:~$ social
-
-GitHub      → github.com/nopblink
+researcher@github:~$ mail
 
 Email       → nopblinked@protonmail.com
 ```
