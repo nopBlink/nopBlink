@@ -30,8 +30,6 @@ researcher@github:~$ tree
 │
 ├── osint/
 │
-├── notes/
-│
 └── experiments/
 ```
 ```console
